@@ -1,0 +1,35 @@
+body {
+  background: #0f2027;
+  color: white;
+  font-family: Arial;
+}
+
+.container {
+  width: 400px;
+  margin: auto;
+}
+
+.card {
+  background: #1c1c1c;
+  padding: 15px;
+  margin: 10px 0;
+  border-radius: 10px;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  background: #00c6ff;
+  border: none;
+  color: white;
+}
+
+.connect {
+  background: orange;
+}
+
+.tx {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+}
